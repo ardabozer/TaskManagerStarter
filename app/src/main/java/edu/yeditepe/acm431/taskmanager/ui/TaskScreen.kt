@@ -110,8 +110,11 @@ fun TaskScreenContent(
                     // Reuse TaskItem for every row.
 
 
+
+
                     // TODO Q2-2: Pass a callback that calls
                     // onTaskCompletionChange(task.id, newCompletionValue).
+
                 }
             }
         }
